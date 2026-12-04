@@ -3,7 +3,9 @@
 //   - "Dublin Core + ccv" runs against the full data plus the ccv vocabulary (for labels).
 // Oxigraph is a SPARQL engine compiled to WebAssembly; it runs entirely in this page.
 
-import init, { Store } from "https://cdn.jsdelivr.net/npm/oxigraph@0.5.9/web.js";
+// Vendored from npm oxigraph@0.5.9 (see js/vendor/oxigraph-0.5.9/SOURCE.txt), so no third-party
+// script runs on this page. web.js loads web_bg.wasm from its own folder.
+import init, { Store } from "./vendor/oxigraph-0.5.9/web.js";
 
 const $ = (selector) => document.querySelector(selector);
 const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (c) =>
@@ -144,7 +146,7 @@ async function renderQuestions(ctx) {
       <p class="comparison"><strong>${escapeHtml(comparison)}</strong></p>
       <div class="sides">
         <section class="side dc" aria-label="Dublin Core only">
-          <h3>Dublin Core only <span class="verdict ${q.dc.verdict}">${escapeHtml(q.dc.label)}</span></h3>
+          <h3>Dublin Core only <span class="verdict ${escapeHtml(q.dc.verdict)}">${escapeHtml(q.dc.label)}</span></h3>
           <p>${escapeHtml(q.dc.note)}</p>
           <p class="count">${dc.rows.length} result${dc.rows.length === 1 ? "" : "s"}</p>
           ${tableHtml(dc, format, { hide: q.keys, marks: extra, caption: `Dublin Core only results for question ${index + 1}` })}
@@ -163,8 +165,8 @@ async function renderQuestions(ctx) {
 
   $("#summary").innerHTML = summary.map((s) => `
     <tr>
-      <th scope="row"><a href="#${s.q.id}">${s.index + 1}. ${escapeHtml(s.q.question)}</a></th>
-      <td><span class="verdict ${s.q.dc.verdict}">${escapeHtml(s.q.dc.label)}</span></td>
+      <th scope="row"><a href="#${escapeHtml(s.q.id)}">${s.index + 1}. ${escapeHtml(s.q.question)}</a></th>
+      <td><span class="verdict ${escapeHtml(s.q.dc.verdict)}">${escapeHtml(s.q.dc.label)}</span></td>
       <td>${s.dc}</td>
       <td>${s.ccv}</td>
       <td class="${s.same ? "same" : "differs"}">${escapeHtml(s.agreement)}</td>

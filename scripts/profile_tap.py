@@ -234,6 +234,7 @@ class Profile:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
   <title>Application Profile</title>
   <meta name="description" content="How Dublin Core and the ccv: vocabulary combine in each Challenged Lineages record, as a DC-TAP table and SHACL shapes.">
   <link rel="preconnect" href="https://fonts.googleapis.com">

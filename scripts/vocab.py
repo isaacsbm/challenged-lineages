@@ -258,6 +258,7 @@ class Vocabulary:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
   <title>Challenged Collections Vocabulary</title>
   <meta name="description" content="The ccv: namespace: terms for challenges to library and educational materials and the links between challenged works.">
   <link rel="alternate" type="text/turtle" href="ccv.ttl">

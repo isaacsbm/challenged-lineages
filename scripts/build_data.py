@@ -347,6 +347,22 @@ def load_authorities():
 
 AUTH = load_authorities()
 
+AUTHORITY_URL_COLUMNS = ("lc", "wikidata", "viaf", "seeAlso")
+
+
+def check_authority_urls():
+    """Every link in an approved row must be a web address. The map turns these into
+    clickable links, so a javascript: or data: value would run code in a visitor's browser."""
+    errors = []
+    for (kind, local), row in AUTH.items():
+        for col in AUTHORITY_URL_COLUMNS:
+            for v in (row.get(col) or "").split("|"):
+                v = v.strip()
+                if v and not re.match(r"https?://[^\s<>\"']+$", v):
+                    errors.append(f"authorities.csv: {kind} '{local}': {col} '{v}' is not an "
+                                  "http(s) address")
+    return errors
+
 
 def name_slug(text):
     """'Renée Nault' -> 'renee-nault', for agent/ and place/ URIs."""
@@ -519,6 +535,7 @@ def main():
                    | {("subject", s) for s in ("Prohibited books", "Censorship")})
         warnings += [f"authorities.csv: approved {kind} '{local}' matches nothing in the collection"
                      for kind, local in AUTH if (kind, local) not in present]
+        errors += check_authority_urls()
 
     for w in warnings:
         print(f"WARNING  {w}")

@@ -138,7 +138,7 @@ export function buildLayersPanel(container, model, layers, onChange) {
         onChange();
       });
     labels.append("span").attr("class", "option-label").html((o) =>
-      `${o.label}${o.note ? ` <em class="note">(${o.note})</em>` : ""}`);
+      `${escapeHtml(o.label)}${o.note ? ` <em class="note">(${escapeHtml(o.note)})</em>` : ""}`);
     labels.append("span").html((o) => count(o.n)).attr("aria-hidden", "true");
     // Screen readers get the count as part of the label text.
     labels.select("input").attr("aria-label", (o) => `${o.label}${o.note ? ` (${o.note})` : ""}, ${o.n}`);
@@ -188,6 +188,8 @@ const CHALLENGE_CCV = ["ccv:challengeVenue", "ccv:challengeOutcome", "ccv:challe
 
 const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+// Only http(s) links are rendered, so a javascript: or data: value can never become a link.
+const isWebUrl = (s) => typeof s === "string" && /^https?:\/\//i.test(s);
 
 export function createDetailPanel(container, model, { onNavigate, onClose }) {
   const { nodeById, clusters, vocab } = model;
@@ -197,7 +199,7 @@ export function createDetailPanel(container, model, { onNavigate, onClose }) {
   function termHtml(term) {
     if (term.startsWith("ccv:")) {
       const def = vocab.definition(term);
-      return `<a href="${vocab.href(term)}" title="${escapeHtml(def)}">${term}</a>`;
+      return `<a href="${escapeHtml(vocab.href(term))}" title="${escapeHtml(def)}">${escapeHtml(term)}</a>`;
     }
     if (term.startsWith("dcterms:")) {
       return `<a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/terms/${term.slice(8)}/">${term}</a>`;
@@ -220,7 +222,7 @@ export function createDetailPanel(container, model, { onNavigate, onClose }) {
     }
     if (vocab.has(id)) {
       // A ccv value: show its label, linked to its concept on the vocabulary page.
-      return `<a class="concept" href="${vocab.href(id)}" title="${escapeHtml(id)}">${escapeHtml(vocab.label(id))}</a>`;
+      return `<a class="concept" href="${escapeHtml(vocab.href(id))}" title="${escapeHtml(id)}">${escapeHtml(vocab.label(id))}</a>`;
     }
     const linked = model.byId.get(id);
     if (linked?.["foaf:name"] || linked?.["rdfs:label"]) {
@@ -236,7 +238,7 @@ export function createDetailPanel(container, model, { onNavigate, onClose }) {
       ...asArray(record["madsrdf:isIdentifiedByAuthority"]).map((v) => ["LC", idOf(v)]),
       ...asArray(record["owl:sameAs"]).map((v) => ["Wikidata", idOf(v)]),
       ...asArray(record["rdfs:seeAlso"]).map((v) => ["VIAF", idOf(v)]),
-    ];
+    ].filter(([, href]) => isWebUrl(href));
     if (!links.length) return "";
     return ` <span class="authorities">${links.map(([name, href]) =>
       `<a href="${escapeHtml(href)}" title="${escapeHtml(href)}">${name}</a>`).join(" · ")}</span>`;
@@ -250,7 +252,7 @@ export function createDetailPanel(container, model, { onNavigate, onClose }) {
       ["rdfs:seeAlso", "VIAF"],
     ];
     const rowsHtml = terms.filter(([term]) => asArray(record[term]).length).map(([term, label]) =>
-      `<div class="row"><dt>${term}</dt><dd>${asArray(record[term]).map((v) =>
+      `<div class="row"><dt>${term}</dt><dd>${asArray(record[term]).filter((v) => isWebUrl(idOf(v))).map((v) =>
         `<a href="${escapeHtml(idOf(v))}">${label}</a> <span class="pairing">${escapeHtml(idOf(v).replace(/^https?:\/\//, ""))}</span>`).join("<br>")}</dd></div>`);
     if (!rowsHtml.length) {
       return `<section><h3>Authorities</h3><p class="empty">No authority record linked yet${

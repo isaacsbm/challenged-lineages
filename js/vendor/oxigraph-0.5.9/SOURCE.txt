@@ -1,0 +1,15 @@
+Oxigraph 0.5.9, browser build (https://github.com/oxigraph/oxigraph), licensed MIT OR Apache-2.0.
+
+Downloaded 2026-12-03 from https://cdn.jsdelivr.net/npm/oxigraph@0.5.9/ and checked against the
+SHA-256 hashes jsDelivr publishes for the npm package
+(https://data.jsdelivr.com/v1/packages/npm/oxigraph@0.5.9):
+
+  web.js        phbjkYaMbziExeRrD4UlPW6GDEkDFEhWYFOvzNuQspE=
+  web_bg.wasm   e1yGac/dI8/XBeehDHZ9w6HgusyhiYDaTHvt+zP5q8s=
+  package.json  D9Wv1f7eVb3EzPHrVb3D17r6ZojTPK4eY3PwrrZMfgo=
+
+To check them again (Git Bash):
+  for f in web.js web_bg.wasm package.json; do echo "$f $(openssl dgst -sha256 -binary $f | openssl base64 -A)"; done
+
+To upgrade, download the new version's three files into a new folder, check its hashes the
+same way, and change the import path at the top of js/questions.js.
