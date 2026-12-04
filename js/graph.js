@@ -27,6 +27,12 @@ const WRAP_AT = { work: 22, source: 24, instance: 26 }; // characters per title 
 // Below this zoom the full stacked labels are too small to read (a 16-unit title would be
 // under about 11 px), so the map shows the title-only overview labels instead.
 const OVERVIEW_BELOW = 0.7;
+// The furthest the map zooms out: the smallest label line (.node .meta, 11px in style.css:
+// date and challenge count) still renders at 9 px or larger. This sits above OVERVIEW_BELOW,
+// so every label keeps its identifier, creator, and date line at any zoom.
+const META_FONT_PX = 11;
+const MIN_READABLE_PX = 9;
+const MIN_ZOOM = MIN_READABLE_PX / META_FONT_PX;
 // Type size range, in layout units, for the overview labels. The caps keep short titles
 // ("We") from towering over the rest, and keep challenged works larger than source works
 // and editions, as in the full labels.
@@ -696,7 +702,7 @@ export function createGraph(svgElement, model, { onSelect, insets = () => ({ top
 
   // --- Zoom and pan --------------------------------------------------------------------
   const zoom = d3.zoom()
-    .scaleExtent([0.12, 4])
+    .scaleExtent([MIN_ZOOM, 4])
     .on("zoom", (event) => {
       viewport.attr("transform", event.transform);
       // Title-only labels when zoomed out; full labels (and edge labels) when zoomed in.
@@ -704,7 +710,9 @@ export function createGraph(svgElement, model, { onSelect, insets = () => ({ top
     });
   svg.call(zoom).on("dblclick.zoom", null);
 
-  /** Zoom so every visible node and cluster heading fits between the toolbar and title block. */
+  /** Zoom so every visible node and cluster heading fits between the toolbar and title block,
+   *  but never below MIN_ZOOM: on a small screen the map is centred and the rest is a pan away.
+   *  (zoom.transform doesn't apply scaleExtent itself, so the clamp is done here.) */
   function fit(animate = true) {
     const boxes = [
       ...nodes.filter((n) => visibleNodes.has(n.id)),
@@ -717,7 +725,8 @@ export function createGraph(svgElement, model, { onSelect, insets = () => ({ top
     const y1 = d3.max(boxes, (b) => b.y + b.h / 2);
     const { width, height } = svgElement.getBoundingClientRect();
     const { top, bottom } = insets();
-    const k = Math.min(2, 0.96 * Math.min((width - 24) / (x1 - x0), (height - top - bottom) / (y1 - y0)));
+    const k = Math.max(MIN_ZOOM,
+      Math.min(2, 0.96 * Math.min((width - 24) / (x1 - x0), (height - top - bottom) / (y1 - y0))));
     const t = d3.zoomIdentity
       .translate(width / 2, top + (height - top - bottom) / 2)
       .scale(k)
