@@ -425,9 +425,14 @@
 <W.B.1-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.B.1 C1" ;
+    dcterms:date "1960" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.B.1> .
+    dcterms:description "A Tulsa, OK teacher was fired for assigning the book to an eleventh-grade English class; the school board reinstated the teacher but removed the book from use in the school, 1960" ;
+    dcterms:spatial <place/tulsa-ok> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.B.1> ;
+    ccv:challengeVenue ccv:venue-classroom-curriculum ;
+    ccv:challengeOutcome ccv:outcome-removed-from-curriculum .
 
 <W.B.1-C2>
     a dcmitype:Event ;
@@ -706,9 +711,11 @@
     dcterms:identifier "W.B.4 C1" ;
     dcterms:date "1987" ;
     dcterms:type dcmitype:Event ;
+    dcterms:description "Challenged at the Baptist College in Charleston, SC because of \"language and sexual references in the book\", 1987" ;
     dcterms:spatial <place/baptist-college-charleston-sc> ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.B.4> .
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.B.4> ;
+    ccv:challengeReason ccv:reason-profanity, ccv:reason-sexual-content .
 
 <W.B.5>
     a bf:Work ;
@@ -724,9 +731,13 @@
 <W.B.5-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.B.5 C1" ;
+    dcterms:date "1980" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.B.5> .
+    dcterms:description "Challenged in the Vernon-Verona-Sherrill, NY School District as a \"filthy, trashy sex novel\", 1980" ;
+    dcterms:spatial <place/vernon-verona-sherrill-ny> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.B.5> ;
+    ccv:challengeReason ccv:reason-sexual-content .
 
 <W.B.6>
     a bf:Work ;
@@ -738,13 +749,6 @@
     dcterms:language "eng" ;
     dcterms:isPartOf <cluster/B> ;
     madsrdf:isIdentifiedByAuthority <http://id.loc.gov/authorities/names/no98032047> .
-
-<W.B.6-C1>
-    a dcmitype:Event ;
-    dcterms:identifier "W.B.6 C1" ;
-    dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.B.6> .
 
 <W.B.6-C2>
     a dcmitype:Event ;
@@ -929,9 +933,11 @@
     dcterms:identifier "W.B.10 C2" ;
     dcterms:date "1992" ;
     dcterms:type dcmitype:Event ;
-    dcterms:description "Boone, IA, 1992" ;
+    dcterms:description "Challenged in the Boone, IA School District for glamorizing smoking and drinking and for excessive violence and obscenities, 1992" ;
     dcterms:spatial <place/boone-ia> ;
-    dcterms:relation <W.B.10> .
+    dcterms:source "Harker, S. T. (2019, January 8). The Outsiders by S.E. Hinton [Podcast episode]. Banned Library. https://www.bannedlibrary.com/podcast/2019/1/8/the-outsiders-by-se-hinton" ;
+    dcterms:relation <W.B.10> ;
+    ccv:challengeReason ccv:reason-drugs, ccv:reason-violence, ccv:reason-profanity .
 
 <W.B.11>
     a bf:Work ;
@@ -949,9 +955,14 @@
 <W.B.11-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.B.11 C1" ;
+    dcterms:date "1978" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.B.11> .
+    dcterms:description "Banned from Anaheim Union High School District English classrooms, 1978" ;
+    dcterms:spatial <place/anaheim-ca> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.B.11> ;
+    ccv:challengeVenue ccv:venue-classroom-curriculum ;
+    ccv:challengeOutcome ccv:outcome-removed-from-curriculum .
 
 <W.B.12>
     a bf:Work ;
@@ -972,9 +983,13 @@
 <W.B.12-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.B.12 C1" ;
+    dcterms:date "1974" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.B.12> .
+    dcterms:description "Challenged in the Dallas Independent School District high school libraries, 1974" ;
+    dcterms:spatial <place/dallas-tx> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.B.12> ;
+    ccv:challengeVenue ccv:venue-school-library .
 
 <W.C.1>
     a bf:Work ;
@@ -991,9 +1006,14 @@
 <W.C.1-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.C.1 C1" ;
+    dcterms:date "1933" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.C.1> .
+    dcterms:description "Burned by the Nazis in Germany because it \"deals with low love affairs\", 1933" ;
+    dcterms:spatial <place/germany> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.C.1> ;
+    ccv:challengeVenue ccv:venue-government-censor ;
+    ccv:challengeOutcome ccv:outcome-banned .
 
 <W.C.1-C2>
     a dcmitype:Event ;
@@ -1002,7 +1022,7 @@
     dcterms:type dcmitype:Event ;
     dcterms:description "Banned in Boston, 1927" ;
     dcterms:spatial <place/boston> ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
     dcterms:relation <W.C.1> ;
     ccv:challengeOutcome ccv:outcome-banned .
 
@@ -1024,9 +1044,13 @@
 <W.C.2-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.C.2 C1" ;
+    dcterms:date "1978" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.C.2> .
+    dcterms:description "Challenged in Goffstown, NH for \"objectionable\" language, 1978" ;
+    dcterms:spatial <place/goffstown-nh> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.C.2> ;
+    ccv:challengeReason ccv:reason-profanity .
 
 <W.C.3>
     a bf:Work ;
@@ -1070,9 +1094,13 @@
 <W.C.4-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.C.4 C1" ;
+    dcterms:date "1975" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.C.4> .
+    dcterms:description "Excerpts banned in Butler, PA, 1975" ;
+    dcterms:spatial <place/butler-pa> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.C.4> ;
+    ccv:challengeOutcome ccv:outcome-banned .
 
 <W.C.5>
     a bf:Work ;
@@ -1088,9 +1116,14 @@
 <W.C.5-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.C.5 C1" ;
+    dcterms:date "1988" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.C.5> .
+    dcterms:description "Challenged as a ninth-grade summer reading option because it is \"rife with profanity and explicit sex\", 1988" ;
+    dcterms:spatial <place/prince-william-county-va> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.C.5> ;
+    ccv:challengeVenue ccv:venue-classroom-curriculum ;
+    ccv:challengeReason ccv:reason-profanity, ccv:reason-sexually-explicit .
 
 <W.C.6>
     a bf:Work ;
@@ -1136,9 +1169,16 @@
 <W.C.7-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.C.7 C1" ;
+    dcterms:date "1997" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.C.7> .
+    dcterms:description "A parent objected to the novel's language and sexual explicitness; retained on Stonewall Jackson High School's academically advanced reading list, 1997" ;
+    dcterms:spatial <place/brentsville-va> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.C.7> ;
+    ccv:challengeVenue ccv:venue-classroom-curriculum ;
+    ccv:challengeOutcome ccv:outcome-retained ;
+    ccv:challengeReason ccv:reason-profanity, ccv:reason-sexually-explicit ;
+    ccv:challengeInitiator ccv:initiator-parent .
 
 <W.C.8>
     a bf:Work ;
@@ -1396,9 +1436,14 @@
 <W.C.11-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.C.11 C1" ;
+    dcterms:date "1993" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.C.11> .
+    dcterms:description "Challenged in the Columbus, OH schools by a complainant who believed it contains language degrading to Black people and is sexually explicit; retained, 1993" ;
+    dcterms:spatial <place/columbus-oh> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.C.11> ;
+    ccv:challengeOutcome ccv:outcome-retained ;
+    ccv:challengeReason ccv:reason-sexually-explicit .
 
 <W.C.11-C2>
     a dcmitype:Event ;
@@ -1706,9 +1751,13 @@
 <W.E.1-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.E.1 C1" ;
+    dcterms:date "1918" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.E.1> .
+    dcterms:description "Burned in the United States, 1918" ;
+    dcterms:spatial <place/united-states> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.E.1> ;
+    ccv:challengeOutcome ccv:outcome-banned .
 
 <W.E.1-C2>
     a dcmitype:Event ;
@@ -1720,7 +1769,7 @@
     dcterms:source "United States v. One Book Called \"Ulysses\", 5 F. Supp. 182 (S.D.N.Y. 1933)" ;
     dcterms:relation <W.E.1> ;
     ccv:challengeVenue ccv:venue-court ;
-    ccv:challengeOutcome ccv:outcome-banned, ccv:outcome-retained .
+    ccv:challengeOutcome ccv:outcome-retained .
 
 <W.E.2>
     a bf:Work ;
@@ -1741,9 +1790,14 @@
 <W.E.2-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.E.2 C1" ;
+    dcterms:date "1986" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.E.2> .
+    dcterms:description "Banned by the Graves County School District in Mayfield, KY for \"offensive and obscene passages referring to abortion\" and for taking God's name in vain; the decision was reversed a week later after pressure from the ACLU, 1986" ;
+    dcterms:spatial <place/mayfield-ky> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.E.2> ;
+    ccv:challengeOutcome ccv:outcome-retained ;
+    ccv:challengeReason ccv:reason-profanity .
 
 <W.E.3>
     a bf:Work ;
@@ -1858,9 +1912,13 @@
 <W.E.6-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.E.6 C1" ;
+    dcterms:date "2001" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.E.6> .
+    dcterms:description "Burned as satanic outside Christ Community Church in Alamogordo, NM, with other Tolkien novels, 2001" ;
+    dcterms:spatial <place/alamogordo-nm> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.E.6> ;
+    ccv:challengeReason ccv:reason-occult-satanic .
 
 <W.E.7>
     a bf:Work ;
@@ -1991,9 +2049,15 @@
 <W.F.1-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.F.1 C1" ;
+    dcterms:date "1929" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.F.1> .
+    dcterms:description "Banned by U.S. Customs, 1929" ;
+    dcterms:spatial <place/united-states> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.F.1> ;
+    ccv:challengeVenue ccv:venue-customs-or-postal-authority ;
+    ccv:challengeOutcome ccv:outcome-banned ;
+    ccv:challengeInitiator ccv:initiator-government-decision-maker .
 
 <W.F.1-C2>
     a dcmitype:Event ;
@@ -2025,9 +2089,15 @@
 <W.F.2-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.F.2 C1" ;
+    dcterms:date "1956/1959" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.F.2> .
+    dcterms:description "Banned as obscene in France, 1956-1959" ;
+    dcterms:spatial <place/france> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.F.2> ;
+    ccv:challengeVenue ccv:venue-government-censor ;
+    ccv:challengeOutcome ccv:outcome-banned ;
+    ccv:challengeInitiator ccv:initiator-government-decision-maker .
 
 <W.F.2-C2>
     a dcmitype:Event ;
@@ -2057,9 +2127,13 @@
 <W.F.3-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.F.3 C1" ;
+    dcterms:date "1930" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.F.3> .
+    dcterms:description "Banned in Boston, MA, 1930" ;
+    dcterms:spatial <place/boston> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.F.3> ;
+    ccv:challengeOutcome ccv:outcome-banned .
 
 <W.F.4>
     a bf:Work ;
@@ -2080,9 +2154,15 @@
 <W.F.4-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.F.4 C1" ;
+    dcterms:date "1940" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.F.4> .
+    dcterms:description "Declared non-mailable by the U.S. Post Office, 1940" ;
+    dcterms:spatial <place/united-states> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.F.4> ;
+    ccv:challengeVenue ccv:venue-customs-or-postal-authority ;
+    ccv:challengeOutcome ccv:outcome-banned ;
+    ccv:challengeInitiator ccv:initiator-government-decision-maker .
 
 <W.F.5>
     a bf:Work ;
@@ -2175,9 +2255,14 @@
 <W.F.6-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.F.6 C1" ;
+    dcterms:date "1939" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.F.6> .
+    dcterms:description "Burned by the East St. Louis, IL Public Library, 1939" ;
+    dcterms:spatial <place/east-st-louis-il> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.F.6> ;
+    ccv:challengeVenue ccv:venue-public-library ;
+    ccv:challengeOutcome ccv:outcome-banned .
 
 <W.F.7>
     a bf:Work ;
@@ -2194,9 +2279,15 @@
 <W.F.7-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.F.7 C1" ;
+    dcterms:date "2006" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.F.7> .
+    dcterms:description "Retained on the High School District 214 reading list in Arlington Heights, IL, with eight other challenged titles, after a school board member raised objections, 2006" ;
+    dcterms:spatial <place/arlington-heights-il> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.F.7> ;
+    ccv:challengeVenue ccv:venue-classroom-curriculum ;
+    ccv:challengeOutcome ccv:outcome-retained ;
+    ccv:challengeInitiator ccv:initiator-board-member-or-administrator .
 
 <W.F.7-C2>
     a dcmitype:Event ;
@@ -2221,9 +2312,14 @@
 <W.F.8-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.F.8 C1" ;
+    dcterms:date "1975" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.F.8> .
+    dcterms:description "Banned in Levittown, NY because of the \"book's explicit sexual scenes, violence, and obscene language\", 1975" ;
+    dcterms:spatial <place/levittown-ny> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
+    dcterms:relation <W.F.8> ;
+    ccv:challengeOutcome ccv:outcome-banned ;
+    ccv:challengeReason ccv:reason-sexually-explicit, ccv:reason-violence, ccv:reason-profanity .
 
 <W.F.8-C2>
     a dcmitype:Event ;
@@ -2240,7 +2336,7 @@
     dcterms:type dcmitype:Event ;
     dcterms:description "Copies burned, Drake, ND, 1973" ;
     dcterms:spatial <place/drake-nd> ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics" ;
     dcterms:relation <W.F.8> ;
     ccv:challengeOutcome ccv:outcome-banned .
 
@@ -2259,9 +2355,14 @@
 <W.F.9-C1>
     a dcmitype:Event ;
     dcterms:identifier "W.F.9 C1" ;
+    dcterms:date "1972" ;
     dcterms:type dcmitype:Event ;
-    dcterms:source "ALA Banned & Challenged Classics" ;
-    dcterms:relation <W.F.9> .
+    dcterms:description "Banned by the Strongsville, OH school board, 1972; the board's action was overturned in 1976 in Minarcini v. Strongsville City School District" ;
+    dcterms:spatial <place/strongsville-oh> ;
+    dcterms:source "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics", "Minarcini v. Strongsville City School District, 541 F.2d 577 (6th Cir. 1976)" ;
+    dcterms:relation <W.F.9> ;
+    ccv:challengeOutcome ccv:outcome-retained ;
+    ccv:challengeInitiator ccv:initiator-board-member-or-administrator .
 
 <W.S.1>
     a bf:Work ;
@@ -3126,6 +3227,18 @@
     owl:sameAs <http://www.wikidata.org/entity/Q220480> ;
     rdfs:seeAlso <http://viaf.org/viaf/62824341> .
 
+<place/alamogordo-nm>
+    a dcterms:Location ;
+    rdfs:label "Alamogordo, NM" .
+
+<place/anaheim-ca>
+    a dcterms:Location ;
+    rdfs:label "Anaheim, CA" .
+
+<place/arlington-heights-il>
+    a dcterms:Location ;
+    rdfs:label "Arlington Heights, IL" .
+
 <place/baptist-college-charleston-sc>
     a dcterms:Location ;
     rdfs:label "Baptist College, Charleston, SC" ;
@@ -3146,11 +3259,27 @@
     owl:sameAs <http://www.wikidata.org/entity/Q100> ;
     rdfs:seeAlso <http://viaf.org/viaf/319145857930123021471> .
 
+<place/brentsville-va>
+    a dcterms:Location ;
+    rdfs:label "Brentsville, VA" .
+
+<place/butler-pa>
+    a dcterms:Location ;
+    rdfs:label "Butler, PA" .
+
+<place/columbus-oh>
+    a dcterms:Location ;
+    rdfs:label "Columbus, OH" .
+
 <place/concord-ma>
     a dcterms:Location ;
     rdfs:label "Concord, MA" ;
     madsrdf:isIdentifiedByAuthority <http://id.loc.gov/authorities/names/n79043933> ;
     rdfs:seeAlso <http://viaf.org/viaf/124320858> .
+
+<place/dallas-tx>
+    a dcterms:Location ;
+    rdfs:label "Dallas, TX" .
 
 <place/drake-nd>
     a dcterms:Location ;
@@ -3158,6 +3287,26 @@
     madsrdf:isIdentifiedByAuthority <http://id.loc.gov/authorities/names/n90686318> ;
     owl:sameAs <http://www.wikidata.org/entity/Q1146851> ;
     rdfs:seeAlso <http://viaf.org/viaf/123285226> .
+
+<place/east-st-louis-il>
+    a dcterms:Location ;
+    rdfs:label "East St. Louis, IL" .
+
+<place/france>
+    a dcterms:Location ;
+    rdfs:label "France" .
+
+<place/germany>
+    a dcterms:Location ;
+    rdfs:label "Germany" .
+
+<place/goffstown-nh>
+    a dcterms:Location ;
+    rdfs:label "Goffstown, NH" .
+
+<place/levittown-ny>
+    a dcterms:Location ;
+    rdfs:label "Levittown, NY" .
 
 <place/lexington-richland-5-sc>
     a dcterms:Location ;
@@ -3169,6 +3318,10 @@
     madsrdf:isIdentifiedByAuthority <http://id.loc.gov/authorities/names/n79007084> ;
     owl:sameAs <http://www.wikidata.org/entity/Q771> ;
     rdfs:seeAlso <http://viaf.org/viaf/130169058> .
+
+<place/mayfield-ky>
+    a dcterms:Location ;
+    rdfs:label "Mayfield, KY" .
 
 <place/mcminn-county-tn>
     a dcterms:Location ;
@@ -3184,12 +3337,24 @@
     owl:sameAs <http://www.wikidata.org/entity/Q836663> ;
     rdfs:seeAlso <http://viaf.org/viaf/150113333> .
 
+<place/prince-william-county-va>
+    a dcterms:Location ;
+    rdfs:label "Prince William County, VA" .
+
 <place/riverside-unified-ca>
     a dcterms:Location ;
     rdfs:label "Riverside Unified, CA" ;
     madsrdf:isIdentifiedByAuthority <http://id.loc.gov/authorities/names/n85176793> ;
     owl:sameAs <http://www.wikidata.org/entity/Q7338637> ;
     rdfs:seeAlso <http://viaf.org/viaf/150163448> .
+
+<place/strongsville-oh>
+    a dcterms:Location ;
+    rdfs:label "Strongsville, OH" .
+
+<place/tulsa-ok>
+    a dcterms:Location ;
+    rdfs:label "Tulsa, OK" .
 
 <place/ussr>
     a dcterms:Location ;
@@ -3211,6 +3376,10 @@
     madsrdf:isIdentifiedByAuthority <http://id.loc.gov/authorities/names/n78095330> ;
     owl:sameAs <http://www.wikidata.org/entity/Q30> ;
     rdfs:seeAlso <http://viaf.org/viaf/130168302> .
+
+<place/vernon-verona-sherrill-ny>
+    a dcterms:Location ;
+    rdfs:label "Vernon-Verona-Sherrill, NY" .
 
 <place/west-ada-sd-id>
     a dcterms:Location ;

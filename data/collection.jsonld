@@ -1138,17 +1138,34 @@
       "@id": "W.B.1-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.B.1 C1",
+      "dcterms:date": "1960",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "A Tulsa, OK teacher was fired for assigning the book to an eleventh-grade English class; the school board reinstated the teacher but removed the book from use in the school, 1960"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/tulsa-ok"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.B.1"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-classroom-curriculum"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-removed-from-curriculum"
         }
       ]
     },
@@ -2055,15 +2072,26 @@
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Challenged at the Baptist College in Charleston, SC because of \"language and sexual references in the book\", 1987"
+      ],
       "dcterms:spatial": {
         "@id": "place/baptist-college-charleston-sc"
       },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.B.4"
+        }
+      ],
+      "ccv:challengeReason": [
+        {
+          "@id": "ccv:reason-profanity"
+        },
+        {
+          "@id": "ccv:reason-sexual-content"
         }
       ]
     },
@@ -2099,17 +2127,29 @@
       "@id": "W.B.5-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.B.5 C1",
+      "dcterms:date": "1980",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Challenged in the Vernon-Verona-Sherrill, NY School District as a \"filthy, trashy sex novel\", 1980"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/vernon-verona-sherrill-ny"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.B.5"
+        }
+      ],
+      "ccv:challengeReason": [
+        {
+          "@id": "ccv:reason-sexual-content"
         }
       ]
     },
@@ -2138,24 +2178,6 @@
       "madsrdf:isIdentifiedByAuthority": {
         "@id": "http://id.loc.gov/authorities/names/no98032047"
       }
-    },
-    {
-      "@id": "W.B.6-C1",
-      "@type": "dcmitype:Event",
-      "dcterms:identifier": "W.B.6 C1",
-      "dcterms:type": [
-        {
-          "@id": "dcmitype:Event"
-        }
-      ],
-      "dcterms:source": [
-        "ALA Banned & Challenged Classics"
-      ],
-      "dcterms:relation": [
-        {
-          "@id": "W.B.6"
-        }
-      ]
     },
     {
       "@id": "W.B.6-C2",
@@ -2700,14 +2722,28 @@
         }
       ],
       "dcterms:description": [
-        "Boone, IA, 1992"
+        "Challenged in the Boone, IA School District for glamorizing smoking and drinking and for excessive violence and obscenities, 1992"
       ],
       "dcterms:spatial": {
         "@id": "place/boone-ia"
       },
+      "dcterms:source": [
+        "Harker, S. T. (2019, January 8). The Outsiders by S.E. Hinton [Podcast episode]. Banned Library. https://www.bannedlibrary.com/podcast/2019/1/8/the-outsiders-by-se-hinton"
+      ],
       "dcterms:relation": [
         {
           "@id": "W.B.10"
+        }
+      ],
+      "ccv:challengeReason": [
+        {
+          "@id": "ccv:reason-drugs"
+        },
+        {
+          "@id": "ccv:reason-violence"
+        },
+        {
+          "@id": "ccv:reason-profanity"
         }
       ]
     },
@@ -2751,17 +2787,34 @@
       "@id": "W.B.11-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.B.11 C1",
+      "dcterms:date": "1978",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Banned from Anaheim Union High School District English classrooms, 1978"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/anaheim-ca"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.B.11"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-classroom-curriculum"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-removed-from-curriculum"
         }
       ]
     },
@@ -2820,17 +2873,29 @@
       "@id": "W.B.12-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.B.12 C1",
+      "dcterms:date": "1974",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Challenged in the Dallas Independent School District high school libraries, 1974"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/dallas-tx"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.B.12"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-school-library"
         }
       ]
     },
@@ -2869,17 +2934,34 @@
       "@id": "W.C.1-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.C.1 C1",
+      "dcterms:date": "1933",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Burned by the Nazis in Germany because it \"deals with low love affairs\", 1933"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/germany"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.C.1"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-government-censor"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-banned"
         }
       ]
     },
@@ -2900,7 +2982,7 @@
         "@id": "place/boston"
       },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
@@ -2963,17 +3045,29 @@
       "@id": "W.C.2-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.C.2 C1",
+      "dcterms:date": "1978",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Challenged in Goffstown, NH for \"objectionable\" language, 1978"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/goffstown-nh"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.C.2"
+        }
+      ],
+      "ccv:challengeReason": [
+        {
+          "@id": "ccv:reason-profanity"
         }
       ]
     },
@@ -3106,17 +3200,29 @@
       "@id": "W.C.4-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.C.4 C1",
+      "dcterms:date": "1975",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Excerpts banned in Butler, PA, 1975"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/butler-pa"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.C.4"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-banned"
         }
       ]
     },
@@ -3152,17 +3258,37 @@
       "@id": "W.C.5-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.C.5 C1",
+      "dcterms:date": "1988",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Challenged as a ninth-grade summer reading option because it is \"rife with profanity and explicit sex\", 1988"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/prince-william-county-va"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.C.5"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-classroom-curriculum"
+        }
+      ],
+      "ccv:challengeReason": [
+        {
+          "@id": "ccv:reason-profanity"
+        },
+        {
+          "@id": "ccv:reason-sexually-explicit"
         }
       ]
     },
@@ -3290,17 +3416,47 @@
       "@id": "W.C.7-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.C.7 C1",
+      "dcterms:date": "1997",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "A parent objected to the novel's language and sexual explicitness; retained on Stonewall Jackson High School's academically advanced reading list, 1997"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/brentsville-va"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.C.7"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-classroom-curriculum"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-retained"
+        }
+      ],
+      "ccv:challengeReason": [
+        {
+          "@id": "ccv:reason-profanity"
+        },
+        {
+          "@id": "ccv:reason-sexually-explicit"
+        }
+      ],
+      "ccv:challengeInitiator": [
+        {
+          "@id": "ccv:initiator-parent"
         }
       ]
     },
@@ -4067,17 +4223,34 @@
       "@id": "W.C.11-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.C.11 C1",
+      "dcterms:date": "1993",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Challenged in the Columbus, OH schools by a complainant who believed it contains language degrading to Black people and is sexually explicit; retained, 1993"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/columbus-oh"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.C.11"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-retained"
+        }
+      ],
+      "ccv:challengeReason": [
+        {
+          "@id": "ccv:reason-sexually-explicit"
         }
       ]
     },
@@ -4993,17 +5166,29 @@
       "@id": "W.E.1-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.E.1 C1",
+      "dcterms:date": "1918",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Burned in the United States, 1918"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/united-states"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.E.1"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-banned"
         }
       ]
     },
@@ -5037,9 +5222,6 @@
         }
       ],
       "ccv:challengeOutcome": [
-        {
-          "@id": "ccv:outcome-banned"
-        },
         {
           "@id": "ccv:outcome-retained"
         }
@@ -5100,17 +5282,34 @@
       "@id": "W.E.2-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.E.2 C1",
+      "dcterms:date": "1986",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Banned by the Graves County School District in Mayfield, KY for \"offensive and obscene passages referring to abortion\" and for taking God's name in vain; the decision was reversed a week later after pressure from the ACLU, 1986"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/mayfield-ky"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.E.2"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-retained"
+        }
+      ],
+      "ccv:challengeReason": [
+        {
+          "@id": "ccv:reason-profanity"
         }
       ]
     },
@@ -5443,17 +5642,29 @@
       "@id": "W.E.6-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.E.6 C1",
+      "dcterms:date": "2001",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Burned as satanic outside Christ Community Church in Alamogordo, NM, with other Tolkien novels, 2001"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/alamogordo-nm"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.E.6"
+        }
+      ],
+      "ccv:challengeReason": [
+        {
+          "@id": "ccv:reason-occult-satanic"
         }
       ]
     },
@@ -5848,17 +6059,39 @@
       "@id": "W.F.1-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.F.1 C1",
+      "dcterms:date": "1929",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Banned by U.S. Customs, 1929"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/united-states"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.F.1"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-customs-or-postal-authority"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-banned"
+        }
+      ],
+      "ccv:challengeInitiator": [
+        {
+          "@id": "ccv:initiator-government-decision-maker"
         }
       ]
     },
@@ -5947,17 +6180,39 @@
       "@id": "W.F.2-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.F.2 C1",
+      "dcterms:date": "1956/1959",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Banned as obscene in France, 1956-1959"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/france"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.F.2"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-government-censor"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-banned"
+        }
+      ],
+      "ccv:challengeInitiator": [
+        {
+          "@id": "ccv:initiator-government-decision-maker"
         }
       ]
     },
@@ -6038,17 +6293,29 @@
       "@id": "W.F.3-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.F.3 C1",
+      "dcterms:date": "1930",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Banned in Boston, MA, 1930"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/boston"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.F.3"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-banned"
         }
       ]
     },
@@ -6107,17 +6374,39 @@
       "@id": "W.F.4-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.F.4 C1",
+      "dcterms:date": "1940",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Declared non-mailable by the U.S. Post Office, 1940"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/united-states"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.F.4"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-customs-or-postal-authority"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-banned"
+        }
+      ],
+      "ccv:challengeInitiator": [
+        {
+          "@id": "ccv:initiator-government-decision-maker"
         }
       ]
     },
@@ -6394,17 +6683,34 @@
       "@id": "W.F.6-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.F.6 C1",
+      "dcterms:date": "1939",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Burned by the East St. Louis, IL Public Library, 1939"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/east-st-louis-il"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.F.6"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-public-library"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-banned"
         }
       ]
     },
@@ -6443,17 +6749,39 @@
       "@id": "W.F.7-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.F.7 C1",
+      "dcterms:date": "2006",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Retained on the High School District 214 reading list in Arlington Heights, IL, with eight other challenged titles, after a school board member raised objections, 2006"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/arlington-heights-il"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.F.7"
+        }
+      ],
+      "ccv:challengeVenue": [
+        {
+          "@id": "ccv:venue-classroom-curriculum"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-retained"
+        }
+      ],
+      "ccv:challengeInitiator": [
+        {
+          "@id": "ccv:initiator-board-member-or-administrator"
         }
       ]
     },
@@ -6511,17 +6839,40 @@
       "@id": "W.F.8-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.F.8 C1",
+      "dcterms:date": "1975",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Banned in Levittown, NY because of the \"book's explicit sexual scenes, violence, and obscene language\", 1975"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/levittown-ny"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
           "@id": "W.F.8"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-banned"
+        }
+      ],
+      "ccv:challengeReason": [
+        {
+          "@id": "ccv:reason-sexually-explicit"
+        },
+        {
+          "@id": "ccv:reason-violence"
+        },
+        {
+          "@id": "ccv:reason-profanity"
         }
       ]
     },
@@ -6561,7 +6912,7 @@
         "@id": "place/drake-nd"
       },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics"
       ],
       "dcterms:relation": [
         {
@@ -6609,17 +6960,35 @@
       "@id": "W.F.9-C1",
       "@type": "dcmitype:Event",
       "dcterms:identifier": "W.F.9 C1",
+      "dcterms:date": "1972",
       "dcterms:type": [
         {
           "@id": "dcmitype:Event"
         }
       ],
+      "dcterms:description": [
+        "Banned by the Strongsville, OH school board, 1972; the board's action was overturned in 1976 in Minarcini v. Strongsville City School District"
+      ],
+      "dcterms:spatial": {
+        "@id": "place/strongsville-oh"
+      },
       "dcterms:source": [
-        "ALA Banned & Challenged Classics"
+        "American Library Association. (2016, August). Classics [Banned & challenged books]. https://www.ala.org/advocacy/bbooks/frequentlychallengedbooks/classics",
+        "Minarcini v. Strongsville City School District, 541 F.2d 577 (6th Cir. 1976)"
       ],
       "dcterms:relation": [
         {
           "@id": "W.F.9"
+        }
+      ],
+      "ccv:challengeOutcome": [
+        {
+          "@id": "ccv:outcome-retained"
+        }
+      ],
+      "ccv:challengeInitiator": [
+        {
+          "@id": "ccv:initiator-board-member-or-administrator"
         }
       ]
     },
@@ -9129,6 +9498,21 @@
       ]
     },
     {
+      "@id": "place/alamogordo-nm",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Alamogordo, NM"
+    },
+    {
+      "@id": "place/anaheim-ca",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Anaheim, CA"
+    },
+    {
+      "@id": "place/arlington-heights-il",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Arlington Heights, IL"
+    },
+    {
       "@id": "place/baptist-college-charleston-sc",
       "@type": "dcterms:Location",
       "rdfs:label": "Baptist College, Charleston, SC",
@@ -9178,6 +9562,21 @@
       ]
     },
     {
+      "@id": "place/brentsville-va",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Brentsville, VA"
+    },
+    {
+      "@id": "place/butler-pa",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Butler, PA"
+    },
+    {
+      "@id": "place/columbus-oh",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Columbus, OH"
+    },
+    {
       "@id": "place/concord-ma",
       "@type": "dcterms:Location",
       "rdfs:label": "Concord, MA",
@@ -9189,6 +9588,11 @@
           "@id": "http://viaf.org/viaf/124320858"
         }
       ]
+    },
+    {
+      "@id": "place/dallas-tx",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Dallas, TX"
     },
     {
       "@id": "place/drake-nd",
@@ -9207,6 +9611,31 @@
           "@id": "http://viaf.org/viaf/123285226"
         }
       ]
+    },
+    {
+      "@id": "place/east-st-louis-il",
+      "@type": "dcterms:Location",
+      "rdfs:label": "East St. Louis, IL"
+    },
+    {
+      "@id": "place/france",
+      "@type": "dcterms:Location",
+      "rdfs:label": "France"
+    },
+    {
+      "@id": "place/germany",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Germany"
+    },
+    {
+      "@id": "place/goffstown-nh",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Goffstown, NH"
+    },
+    {
+      "@id": "place/levittown-ny",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Levittown, NY"
     },
     {
       "@id": "place/lexington-richland-5-sc",
@@ -9230,6 +9659,11 @@
           "@id": "http://viaf.org/viaf/130169058"
         }
       ]
+    },
+    {
+      "@id": "place/mayfield-ky",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Mayfield, KY"
     },
     {
       "@id": "place/mcminn-county-tn",
@@ -9268,6 +9702,11 @@
       ]
     },
     {
+      "@id": "place/prince-william-county-va",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Prince William County, VA"
+    },
+    {
       "@id": "place/riverside-unified-ca",
       "@type": "dcterms:Location",
       "rdfs:label": "Riverside Unified, CA",
@@ -9284,6 +9723,16 @@
           "@id": "http://viaf.org/viaf/150163448"
         }
       ]
+    },
+    {
+      "@id": "place/strongsville-oh",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Strongsville, OH"
+    },
+    {
+      "@id": "place/tulsa-ok",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Tulsa, OK"
     },
     {
       "@id": "place/ussr",
@@ -9338,6 +9787,11 @@
           "@id": "http://viaf.org/viaf/130168302"
         }
       ]
+    },
+    {
+      "@id": "place/vernon-verona-sherrill-ny",
+      "@type": "dcterms:Location",
+      "rdfs:label": "Vernon-Verona-Sherrill, NY"
     },
     {
       "@id": "place/west-ada-sd-id",
