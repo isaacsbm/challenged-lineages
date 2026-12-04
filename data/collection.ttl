@@ -3565,7 +3565,8 @@
     rdf:predicate ccv:challengeLineage ;
     rdf:object <W.C.1> ;
     ccv:influenceEvidence ccv:evidence-critical-attribution ;
-    dcterms:description "No source found (checked 2026-11-03)." .
+    dcterms:source "Howe, I. (1963). Black boys and native sons. Dissent, Autumn 1963, 353-368. https://www.dissentmagazine.org/wp-content/files_mf/1410972507Black_Boys_and_Native_Sons_Irving_Howe.pdf; Long, D. (2001). Native Son by Richard Wright [StoryLines Midwest discussion guide no. 6]. American Library Association. https://www.ala.org/sites/default/files/tools/content/pastprograms/storylines/files/nativeson.pdf" ;
+    dcterms:description "Howe: \"Behind the book one senses the molding influence of Theodore Dreiser, especially the Dreiser of An American Tragedy\" (p. 356), though he finds the comparison \"finally of limited value.\" ALA's guide: \"Native Son owes a particular debt to\" An American Tragedy. Checked against both." .
 
 <W.C.3#lineage-W.C.2>
     a rdf:Statement ;
@@ -3581,7 +3582,8 @@
     rdf:predicate ccv:challengeLineage ;
     rdf:object <W.C.2> ;
     ccv:influenceEvidence ccv:evidence-critical-attribution ;
-    dcterms:description "No source found (checked 2026-11-03)." .
+    dcterms:source "Howe, I. (1963). Black boys and native sons. Dissent, Autumn 1963, 353-368. https://www.dissentmagazine.org/wp-content/files_mf/1410972507Black_Boys_and_Native_Sons_Irving_Howe.pdf" ;
+    dcterms:description "Howe: \"If such younger novelists as Baldwin and Ralph Ellison were to move beyond Wright's harsh naturalism and toward more supple modes of fiction, that was possible only because Wright had been there first\" (p. 355); he sets Invisible Man \"with Native Son as the major fiction thus far composed by American Negroes\" (p. 362). Checked against the essay." .
 
 <W.C.4#lineage-W.S.24>
     a rdf:Statement ;
@@ -3754,8 +3756,8 @@
     rdf:predicate ccv:challengeLineage ;
     rdf:object <W.S.31> ;
     ccv:influenceEvidence ccv:evidence-author-acknowledged ;
-    dcterms:source "9 memorable facts about \"Bridge to Terabithia\". (n.d.). Mental Floss. https://www.mentalfloss.com/article/650438/bridge-to-terabithia-book-facts" ;
-    dcterms:description "Reports Paterson's 2005 remark that the name Terabithia probably came from Lewis's island Terebinthia; in the novel, Leslie lends Jess the Narnia books. Not checked against the original." .
+    dcterms:source "Rossen, J. (2024, April 2). 9 memorable facts about 'Bridge to Terabithia'. Mental Floss. https://www.mentalfloss.com/article/650438/bridge-to-terabithia-book-facts" ;
+    dcterms:description "Paterson wrote on her website that she realized, when the book was nearly done, that Lewis has an island called Terebinthia: \"I'm sure I borrowed that unconsciously.\" Leslie loves the Chronicles of Narnia. Checked against the article." .
 
 <W.E.7#lineage-W.S.18>
     a rdf:Statement ;
