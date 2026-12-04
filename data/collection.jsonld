@@ -3179,7 +3179,7 @@
           "@id": "ccv:evidence-critical-attribution"
         },
         {
-          "@id": "ccv:evidence-author-acknowledged"
+          "@id": "ccv:evidence-critical-attribution"
         }
       ],
       "madsrdf:isIdentifiedByAuthority": {
@@ -5397,28 +5397,17 @@
           "@id": "W.S.12"
         }
       ],
-      "dcterms:relation": [
-        {
-          "@id": "W.S.31"
-        }
-      ],
       "dcterms:isPartOf": {
         "@id": "cluster/E"
       },
       "ccv:challengeLineage": [
         {
           "@id": "W.S.12"
-        },
-        {
-          "@id": "W.S.31"
         }
       ],
       "ccv:influenceEvidence": [
         {
           "@id": "ccv:evidence-title-or-epigraph-allusion"
-        },
-        {
-          "@id": "ccv:evidence-critical-attribution"
         }
       ],
       "madsrdf:isIdentifiedByAuthority": {
@@ -5687,18 +5676,26 @@
       "dcterms:language": [
         "eng"
       ],
-      "dcterms:relation": [
-        {
-          "@id": "W.S.18"
-        },
+      "dcterms:references": [
         {
           "@id": "W.S.9"
         },
         {
           "@id": "W.S.19"
-        },
+        }
+      ],
+      "dcterms:relation": [
         {
           "@id": "W.S.10"
+        },
+        {
+          "@id": "W.S.36"
+        },
+        {
+          "@id": "W.S.37"
+        },
+        {
+          "@id": "W.S.38"
         }
       ],
       "dcterms:isPartOf": {
@@ -5706,9 +5703,6 @@
       },
       "ccv:challengeLineage": [
         {
-          "@id": "W.S.18"
-        },
-        {
           "@id": "W.S.9"
         },
         {
@@ -5716,9 +5710,33 @@
         },
         {
           "@id": "W.S.10"
+        },
+        {
+          "@id": "W.S.36"
+        },
+        {
+          "@id": "W.S.37"
+        },
+        {
+          "@id": "W.S.38"
         }
       ],
       "ccv:influenceEvidence": [
+        {
+          "@id": "ccv:evidence-explicit-reference"
+        },
+        {
+          "@id": "ccv:evidence-explicit-reference"
+        },
+        {
+          "@id": "ccv:evidence-author-acknowledged"
+        },
+        {
+          "@id": "ccv:evidence-author-acknowledged"
+        },
+        {
+          "@id": "ccv:evidence-author-acknowledged"
+        },
         {
           "@id": "ccv:evidence-author-acknowledged"
         }
@@ -5820,6 +5838,9 @@
         },
         {
           "@id": "W.S.16"
+        },
+        {
+          "@id": "W.S.35"
         }
       ],
       "dcterms:isPartOf": {
@@ -5831,6 +5852,9 @@
         },
         {
           "@id": "W.S.16"
+        },
+        {
+          "@id": "W.S.35"
         }
       ],
       "ccv:influenceEvidence": [
@@ -7468,38 +7492,6 @@
       ]
     },
     {
-      "@id": "W.S.18",
-      "@type": "bf:Work",
-      "dcterms:identifier": "W.S.18",
-      "dcterms:title": "Pride and Prejudice",
-      "dcterms:creator": [
-        {
-          "@id": "agent/jane-austen"
-        }
-      ],
-      "dcterms:type": [
-        {
-          "@id": "dcmitype:Text"
-        }
-      ],
-      "dcterms:language": [
-        "eng"
-      ],
-      "madsrdf:isIdentifiedByAuthority": {
-        "@id": "http://id.loc.gov/authorities/names/n2002041181"
-      },
-      "owl:sameAs": [
-        {
-          "@id": "http://www.wikidata.org/entity/Q170583"
-        }
-      ],
-      "rdfs:seeAlso": [
-        {
-          "@id": "http://viaf.org/viaf/386144783111321996488"
-        }
-      ]
-    },
-    {
       "@id": "W.S.19",
       "@type": "bf:Work",
       "dcterms:identifier": "W.S.19",
@@ -7943,6 +7935,106 @@
       ]
     },
     {
+      "@id": "W.S.35",
+      "@type": "bf:Work",
+      "dcterms:identifier": "W.S.35",
+      "dcterms:title": "East of the Sun and West of the Moon",
+      "dcterms:type": [
+        {
+          "@id": "dcmitype:Text"
+        }
+      ],
+      "dcterms:language": [
+        "eng"
+      ],
+      "dcterms:description": [
+        "Fairy tale"
+      ],
+      "owl:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3021568"
+        }
+      ]
+    },
+    {
+      "@id": "W.S.36",
+      "@type": "bf:Work",
+      "dcterms:identifier": "W.S.36",
+      "dcterms:title": "The Merchant of Venice",
+      "dcterms:creator": [
+        {
+          "@id": "agent/william-shakespeare"
+        }
+      ],
+      "dcterms:type": [
+        {
+          "@id": "dcmitype:Text"
+        }
+      ],
+      "dcterms:language": [
+        "eng"
+      ],
+      "madsrdf:isIdentifiedByAuthority": {
+        "@id": "http://id.loc.gov/authorities/names/n79151413"
+      },
+      "owl:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q206400"
+        }
+      ]
+    },
+    {
+      "@id": "W.S.37",
+      "@type": "bf:Work",
+      "dcterms:identifier": "W.S.37",
+      "dcterms:title": "Jane Eyre",
+      "dcterms:creator": [
+        {
+          "@id": "agent/charlotte-bronte"
+        }
+      ],
+      "dcterms:type": [
+        {
+          "@id": "dcmitype:Text"
+        }
+      ],
+      "dcterms:language": [
+        "eng"
+      ],
+      "owl:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q182961"
+        }
+      ]
+    },
+    {
+      "@id": "W.S.38",
+      "@type": "bf:Work",
+      "dcterms:identifier": "W.S.38",
+      "dcterms:title": "Anne of Green Gables",
+      "dcterms:creator": [
+        {
+          "@id": "agent/l-m-montgomery"
+        }
+      ],
+      "dcterms:type": [
+        {
+          "@id": "dcmitype:Text"
+        }
+      ],
+      "dcterms:language": [
+        "eng"
+      ],
+      "madsrdf:isIdentifiedByAuthority": {
+        "@id": "http://id.loc.gov/authorities/names/no2010143485"
+      },
+      "owl:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q565911"
+        }
+      ]
+    },
+    {
       "@id": "agent/albert-camus",
       "@type": [
         "dcterms:Agent",
@@ -8149,6 +8241,22 @@
       "rdfs:seeAlso": [
         {
           "@id": "http://viaf.org/viaf/22144877"
+        }
+      ]
+    },
+    {
+      "@id": "agent/charlotte-bronte",
+      "@type": [
+        "dcterms:Agent",
+        "foaf:Person"
+      ],
+      "foaf:name": "Charlotte Brontë",
+      "madsrdf:isIdentifiedByAuthority": {
+        "@id": "http://id.loc.gov/authorities/names/n79054114"
+      },
+      "owl:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127332"
         }
       ]
     },
@@ -8516,27 +8624,6 @@
       ]
     },
     {
-      "@id": "agent/jane-austen",
-      "@type": [
-        "dcterms:Agent",
-        "foaf:Person"
-      ],
-      "foaf:name": "Jane Austen",
-      "madsrdf:isIdentifiedByAuthority": {
-        "@id": "http://id.loc.gov/authorities/names/n79032879"
-      },
-      "owl:sameAs": [
-        {
-          "@id": "http://www.wikidata.org/entity/Q36322"
-        }
-      ],
-      "rdfs:seeAlso": [
-        {
-          "@id": "http://viaf.org/viaf/102333412"
-        }
-      ]
-    },
-    {
       "@id": "agent/john-donne",
       "@type": [
         "dcterms:Agent",
@@ -8764,6 +8851,22 @@
       "rdfs:seeAlso": [
         {
           "@id": "http://viaf.org/viaf/71398958"
+        }
+      ]
+    },
+    {
+      "@id": "agent/l-m-montgomery",
+      "@type": [
+        "dcterms:Agent",
+        "foaf:Person"
+      ],
+      "foaf:name": "L. M. Montgomery",
+      "madsrdf:isIdentifiedByAuthority": {
+        "@id": "http://id.loc.gov/authorities/names/n81018346"
+      },
+      "owl:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q273034"
         }
       ]
     },
@@ -9831,8 +9934,8 @@
       "ccv:influenceEvidence": {
         "@id": "ccv:evidence-author-acknowledged"
       },
-      "dcterms:source": "Atwood, M. (2003, June 16). Orwell and me. The Guardian.",
-      "dcterms:description": "Atwood on Nineteen Eighty-Four and the Newspeak appendix she says shaped her novel's epilogue. Not checked against the original."
+      "dcterms:source": "Atwood, M. (2003, June 16). Orwell and me. The Guardian. https://www.theguardian.com/books/2003/jun/16/georgeorwell.artsfeatures",
+      "dcterms:description": "Atwood: \"Orwell became a direct model for me much later in my life - in the real 1984, the year in which I began writing a somewhat different dystopia, The Handmaid's Tale\"; she wanted a dystopia \"from the female point of view - the world according to Julia.\" She reads the Newspeak appendix's past tense as showing the regime has fallen, but does not tie it to her own epilogue here. Checked against the article."
     },
     {
       "@id": "W.A.3-I1#lineage-W.A.3",
@@ -9883,8 +9986,8 @@
       "ccv:influenceEvidence": {
         "@id": "ccv:evidence-genre-lineage"
       },
-      "dcterms:source": "Hintz, C., & Ostry, E. (Eds.). (2003). Utopian and dystopian writing for children and young adults. Routledge.",
-      "dcterms:description": "In an interview here, Lowry denies borrowing consciously from Nineteen Eighty-Four or Brave New World but allows that elements of both are present. Not checked against the original."
+      "dcterms:source": "Hintz, C., & Ostry, E. (2003). Introduction. In C. Hintz & E. Ostry (Eds.), Utopian and dystopian writing for children and young adults (pp. 1-20). Routledge.",
+      "dcterms:description": "Hintz and Ostry: \"Long before child readers encounter Nineteen Eighty-Four (1949) and Brave New World (1932), they have access to the themes of these classics\" (p. 9), and they cite The Giver, in which euthanasia is called, \"in Orwellian fashion, 'release'.\" Checked against the introduction; the book's interview with Lowry is not checked."
     },
     {
       "@id": "W.A.6#lineage-W.A.4",
@@ -9901,8 +10004,8 @@
       "ccv:influenceEvidence": {
         "@id": "ccv:evidence-genre-lineage"
       },
-      "dcterms:source": "Hintz, C., & Ostry, E. (Eds.). (2003). Utopian and dystopian writing for children and young adults. Routledge.",
-      "dcterms:description": "In an interview here, Lowry denies borrowing consciously from Nineteen Eighty-Four or Brave New World but allows that elements of both are present. Not checked against the original."
+      "dcterms:source": "Hintz, C., & Ostry, E. (2003). Introduction. In C. Hintz & E. Ostry (Eds.), Utopian and dystopian writing for children and young adults (pp. 1-20). Routledge.",
+      "dcterms:description": "Hintz and Ostry: \"Long before child readers encounter Nineteen Eighty-Four (1949) and Brave New World (1932), they have access to the themes of these classics\" (p. 9), and they cite The Giver, in which euthanasia is called, \"in Orwellian fashion, 'release'.\" Checked against the introduction; the book's interview with Lowry is not checked."
     },
     {
       "@id": "W.A.7#lineage-W.S.3",
@@ -9919,8 +10022,8 @@
       "ccv:influenceEvidence": {
         "@id": "ccv:evidence-author-acknowledged"
       },
-      "dcterms:source": "Margolis, R. (2008, September 1). A killer story: An interview with Suzanne Collins, author of The Hunger Games. School Library Journal. https://slj.com/story/a-killer-story-an-interview-with-suzanne-collins-author-of-the-hunger-games",
-      "dcterms:description": "Collins describes the myth of Theseus and the Minotaur as a source for the novel. Not checked against the original."
+      "dcterms:source": "Margolis, R. (2010, August 2). The last battle: With 'Mockingjay' on its way, Suzanne Collins weighs in on Katniss and the Capitol. School Library Journal. https://www.slj.com/story/the-last-battle-with-mockingjay-on-its-way-suzanne-collins-weighs-in-on-katniss-and-the-capitol",
+      "dcterms:description": "Collins: \"Theseus and the Minotaur is the classical setup for where The Hunger Games begins\"; she adds that Spartacus \"really becomes more of a model for the arc of the three books.\" Checked against the interview."
     },
     {
       "@id": "W.B.2#lineage-W.B.1",
@@ -10227,10 +10330,10 @@
         "@id": "W.S.24"
       },
       "ccv:influenceEvidence": {
-        "@id": "ccv:evidence-author-acknowledged"
+        "@id": "ccv:evidence-critical-attribution"
       },
-      "dcterms:source": "Ellison, R. (1982). Introduction. In Invisible man (30th anniversary ed.). Random House.",
-      "dcterms:description": "Ellison associates his narrator \"ever so distantly\" with Dostoevsky's underground man. Not checked against the original."
+      "dcterms:source": "Morris, W. (1952, April 13). A tale from underground [Review of the book Invisible man, by R. Ellison]. The New York Times. https://archive.nytimes.com/www.nytimes.com/library/books/072098ellison-invisible.html",
+      "dcterms:description": "Morris calls the narrator's 1,369 light bulbs \"a fine Dostoevskyan touch,\" quotes Notes from Underground on retreating \"into my underground hole,\" and says the novel \"might be subtitled, 'Notes From Underground America.'\" Checked against the review."
     },
     {
       "@id": "W.C.6#lineage-W.S.32",
@@ -10542,24 +10645,6 @@
       "dcterms:description": "Alluded to in the later work's title or epigraph."
     },
     {
-      "@id": "W.E.4#lineage-W.S.31",
-      "@type": "rdf:Statement",
-      "rdf:subject": {
-        "@id": "W.E.4"
-      },
-      "rdf:predicate": {
-        "@id": "ccv:challengeLineage"
-      },
-      "rdf:object": {
-        "@id": "W.S.31"
-      },
-      "ccv:influenceEvidence": {
-        "@id": "ccv:evidence-critical-attribution"
-      },
-      "dcterms:source": "Pullman, P. (1998). The dark side of Narnia. The Guardian.",
-      "dcterms:description": "Critics read the trilogy as a reply to Narnia. Pullman's essay attacks Narnia but does not say his trilogy answers it. Not checked against the original."
-    },
-    {
       "@id": "W.E.5#lineage-W.S.31",
       "@type": "rdf:Statement",
       "rdf:subject": {
@@ -10578,24 +10663,6 @@
       "dcterms:description": "Paterson wrote on her website that she realized, when the book was nearly done, that Lewis has an island called Terebinthia: \"I'm sure I borrowed that unconsciously.\" Leslie loves the Chronicles of Narnia. Checked against the article."
     },
     {
-      "@id": "W.E.7#lineage-W.S.18",
-      "@type": "rdf:Statement",
-      "rdf:subject": {
-        "@id": "W.E.7"
-      },
-      "rdf:predicate": {
-        "@id": "ccv:challengeLineage"
-      },
-      "rdf:object": {
-        "@id": "W.S.18"
-      },
-      "ccv:influenceEvidence": {
-        "@id": "ccv:evidence-author-acknowledged"
-      },
-      "dcterms:source": "Meyer, S. (2011). The Twilight saga: The official illustrated guide. Little, Brown.",
-      "dcterms:description": "Meyer names a classic behind each book in the saga. Not checked against the original."
-    },
-    {
       "@id": "W.E.7#lineage-W.S.9",
       "@type": "rdf:Statement",
       "rdf:subject": {
@@ -10608,10 +10675,10 @@
         "@id": "W.S.9"
       },
       "ccv:influenceEvidence": {
-        "@id": "ccv:evidence-author-acknowledged"
+        "@id": "ccv:evidence-explicit-reference"
       },
-      "dcterms:source": "Meyer, S. (2011). The Twilight saga: The official illustrated guide. Little, Brown.",
-      "dcterms:description": "Meyer names a classic behind each book in the saga. Not checked against the original."
+      "dcterms:source": "Meyer, S. (2006). New moon: Chapter 1 [Sample chapter]. https://stepheniemeyer.com/wp-content/uploads/archive/pdf/newmoon_chapter1.pdf",
+      "dcterms:description": "New Moon's epigraph is from Romeo and Juliet Act II scene vi (\"These violent delights have violent ends\"); in chapter 1 Bella and Edward watch the play, Alice tells her \"You have Romeo and Juliet memorized,\" and Bella calls Romeo \"one of my favorite fictional characters.\" Checked against the chapter."
     },
     {
       "@id": "W.E.7#lineage-W.S.19",
@@ -10626,10 +10693,10 @@
         "@id": "W.S.19"
       },
       "ccv:influenceEvidence": {
-        "@id": "ccv:evidence-author-acknowledged"
+        "@id": "ccv:evidence-explicit-reference"
       },
-      "dcterms:source": "Meyer, S. (2011). The Twilight saga: The official illustrated guide. Little, Brown.",
-      "dcterms:description": "Meyer names a classic behind each book in the saga. Not checked against the original."
+      "dcterms:source": "Meyer, S. (2007). Eclipse: Chapter 1 [Sample chapter]. https://stepheniemeyer.com/wp-content/uploads/archive/pdf/eclipse_chapter1.pdf",
+      "dcterms:description": "In Eclipse chapter 1 Bella rereads \"my much-abused copy of Wuthering Heights,\" and she and Edward argue over Heathcliff and Cathy; she loves \"the inevitability. How nothing can keep them apart.\" Checked against the chapter."
     },
     {
       "@id": "W.E.7#lineage-W.S.10",
@@ -10646,8 +10713,62 @@
       "ccv:influenceEvidence": {
         "@id": "ccv:evidence-author-acknowledged"
       },
-      "dcterms:source": "Meyer, S. (2011). The Twilight saga: The official illustrated guide. Little, Brown.",
-      "dcterms:description": "Meyer names a classic behind each book in the saga. Not checked against the original."
+      "dcterms:source": "Meyer, S. (n.d.). Frequently asked questions: Breaking Dawn. https://stepheniemeyer.com/the-books/breaking-dawn/frequently-asked-questions-breaking-dawn/",
+      "dcterms:description": "A reader asks Meyer, \"What was the other book besides Midsummer Night's Dream that you said influenced Breaking Dawn?\" and she answers without disputing it; the claim rests on that question, not on her own words on this page. Checked against the FAQ."
+    },
+    {
+      "@id": "W.E.7#lineage-W.S.36",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "W.E.7"
+      },
+      "rdf:predicate": {
+        "@id": "ccv:challengeLineage"
+      },
+      "rdf:object": {
+        "@id": "W.S.36"
+      },
+      "ccv:influenceEvidence": {
+        "@id": "ccv:evidence-author-acknowledged"
+      },
+      "dcterms:source": "Meyer, S. (n.d.). Frequently asked questions: Breaking Dawn. https://stepheniemeyer.com/the-books/breaking-dawn/frequently-asked-questions-breaking-dawn/",
+      "dcterms:description": "Meyer: \"Alice tore a page from The Merchant of Venice because the end of Breaking Dawn was going to be somewhat similar.\" Checked against the FAQ."
+    },
+    {
+      "@id": "W.E.7#lineage-W.S.37",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "W.E.7"
+      },
+      "rdf:predicate": {
+        "@id": "ccv:challengeLineage"
+      },
+      "rdf:object": {
+        "@id": "W.S.37"
+      },
+      "ccv:influenceEvidence": {
+        "@id": "ccv:evidence-author-acknowledged"
+      },
+      "dcterms:source": "Valby, K. (2009, September 28). Stephenie Meyer: 12 of my 'Twilight' inspirations. Entertainment Weekly. https://ew.com/gallery/stephenie-meyer-12-my-twilight-inspirations/; Meyer, S. (n.d.). The story of Twilight & getting published. https://stepheniemeyer.com/the-story-of-twilight-getting-published/",
+      "dcterms:description": "Meyer: \"I do think that there are elements of Edward in Edward Rochester and elements of Bella in Jane\"; her site adds that Rochester and Mr. Ferrars \"were the characters that led me to the name Edward.\" Checked against both."
+    },
+    {
+      "@id": "W.E.7#lineage-W.S.38",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "W.E.7"
+      },
+      "rdf:predicate": {
+        "@id": "ccv:challengeLineage"
+      },
+      "rdf:object": {
+        "@id": "W.S.38"
+      },
+      "ccv:influenceEvidence": {
+        "@id": "ccv:evidence-author-acknowledged"
+      },
+      "dcterms:source": "Valby, K. (2009, September 28). Stephenie Meyer: 12 of my 'Twilight' inspirations. Entertainment Weekly. https://ew.com/gallery/stephenie-meyer-12-my-twilight-inspirations/",
+      "dcterms:description": "Meyer: \"The series influenced how my series turned out,\" because Anne's story runs from childhood through engagement, marriage, and children: \"We got the whole life, and I loved that.\" Checked against the gallery."
     },
     {
       "@id": "W.E.8#lineage-W.S.14",
@@ -10664,8 +10785,8 @@
       "ccv:influenceEvidence": {
         "@id": "ccv:evidence-author-acknowledged"
       },
-      "dcterms:source": "BookPage. (2015, May 5). [Interview with Sarah J. Maas on A Court of Thorns and Roses]. https://bookpage.com/?p=115257",
-      "dcterms:description": "Maas says the book began as a retelling of several tales, including Beauty and the Beast and Tam Lin. Not checked against the original."
+      "dcterms:source": "Acree, C. (2015, May 5). Sarah J. Maas on fairy tales, faeries and 'A Court of Thorns and Roses' [Interview]. BookPage. https://www.bookpage.com/interviews/sarah-j-maas-interview-court-thorns-roses/",
+      "dcterms:description": "Asked about mixing \"Beauty and the Beast,\" \"East of the Sun, West of the Moon\" and \"Tam Lin,\" Maas says she \"read as many versions of those tales as I could before starting,\" though \"East of the Sun, West of the Moon\" had \"a greater impact on the book than 'Beauty and the Beast' (which is in the same folktale family).\" Checked against the interview."
     },
     {
       "@id": "W.E.8#lineage-W.S.16",
@@ -10682,8 +10803,26 @@
       "ccv:influenceEvidence": {
         "@id": "ccv:evidence-author-acknowledged"
       },
-      "dcterms:source": "BookPage. (2015, May 5). [Interview with Sarah J. Maas on A Court of Thorns and Roses]. https://bookpage.com/?p=115257",
-      "dcterms:description": "Maas says the book began as a retelling of several tales, including Beauty and the Beast and Tam Lin. Not checked against the original."
+      "dcterms:source": "Acree, C. (2015, May 5). Sarah J. Maas on fairy tales, faeries and 'A Court of Thorns and Roses' [Interview]. BookPage. https://www.bookpage.com/interviews/sarah-j-maas-interview-court-thorns-roses/",
+      "dcterms:description": "Maas: \"I definitely drew more heavily from the evil faerie queen and her relationship to the hero in Tam Lin for Amarantha's inspiration.\" Checked against the interview."
+    },
+    {
+      "@id": "W.E.8#lineage-W.S.35",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "W.E.8"
+      },
+      "rdf:predicate": {
+        "@id": "ccv:challengeLineage"
+      },
+      "rdf:object": {
+        "@id": "W.S.35"
+      },
+      "ccv:influenceEvidence": {
+        "@id": "ccv:evidence-author-acknowledged"
+      },
+      "dcterms:source": "Acree, C. (2015, May 5). Sarah J. Maas on fairy tales, faeries and 'A Court of Thorns and Roses' [Interview]. BookPage. https://www.bookpage.com/interviews/sarah-j-maas-interview-court-thorns-roses/",
+      "dcterms:description": "Maas: \"In some ways, 'East of the Sun, West of the Moon' had a greater impact on the book than 'Beauty and the Beast'\"; the overall structure of Feyre and Tamlin's story, \"the shift from pure love story to Supreme Badass Action, the presence of a dark, wicked queen, all shaped and guided the creation of this book.\" Checked against the interview."
     },
     {
       "@id": "W.E.9#lineage-W.S.15",
