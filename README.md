@@ -157,3 +157,11 @@ Always commit the generated files (`data/`, `terms/`, `profile/`) together with 
 - **Layers** turns on and off: clusters, evidence types, instances, source works, challenge eras, and venues.
 - **Edge labels** switches every edge between its ccv evidence and its Dublin Core relation. This shows what the coined terms add.
 - **Redact** blacks out the title and creator of every challenged record, like a censored government document. Each one is stamped Challenged, Banned (where the challenge outcome is `banned`), or Expurgated, and an expurgated edition loses every other word. Under **Layers → Redaction** you can narrow it to banned and expurgated records only. Hover over or select a record to lift its bars.
+
+## Licence and citation
+
+© 2026 Brittany Isaacson. The data, vocabulary, profile, questions, and site text are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): share them unchanged, non-commercially, with credit. The code is all rights reserved. See [LICENSE.md](LICENSE.md) for the details and exceptions, and [CONTRIBUTING.md](CONTRIBUTING.md) to suggest a challenge record.
+
+Cite as: Isaacson, B. (2026). *Challenged Lineages* [Dataset and website]. https://isaacsbm.github.io/challenged-lineages/
+
+GitHub's "Cite this repository" button reads [CITATION.cff](CITATION.cff). The licence is also stated in the data itself, as `dcterms:license` and `dcterms:rightsHolder` on the dataset and on the ccv vocabulary, from `CONTENT_LICENSE` in `scripts/rdf.py`. To relicense the vocabulary later (for example to CC BY 4.0), change it there for the vocabulary and update LICENSE.md.

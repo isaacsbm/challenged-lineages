@@ -19,6 +19,9 @@
     dcterms:description "Terms describing formal challenges to, and other suppression of, library and educational materials, and the relationships between challenged works."@en ;
     dcterms:creator "Brittany Isaacson" ;
     dcterms:created "2026-10-28"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    dcterms:rightsHolder "Brittany Isaacson" ;
+    dcterms:rights "© 2026 Brittany Isaacson. Licensed under CC BY-NC-ND 4.0: share unchanged, non-commercially, with credit. Code is all rights reserved. See LICENSE.md."@en ;
     rdfs:comment "Created for this assignment and published with the project site, so its URIs resolve."@en ;
     vann:preferredNamespacePrefix "ccv" ;
     vann:preferredNamespaceUri "https://isaacsbm.github.io/challenged-lineages/terms#" .

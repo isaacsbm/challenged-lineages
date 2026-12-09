@@ -460,6 +460,10 @@ def build_graph(records, clusters):
         "dcterms:description": "Metadata analysis of banned classics and the challenged works they inspired.",
         "dcterms:creator": "Brittany Isaacson",
         "dcterms:date": "2026-10-28",
+        # The terms of use travel with the data (see LICENSE.md).
+        "dcterms:license": {"@id": rdf.CONTENT_LICENSE},
+        "dcterms:rightsHolder": "Brittany Isaacson",
+        "dcterms:rights": rdf.RIGHTS_STATEMENT,
         # LCSH headings for what the collection is about, as URIs where approved.
         "dcterms:subject": [{"@id": AUTH[("subject", s)]["lc"]} if ("subject", s) in AUTH else s
                             for s in ("Prohibited books", "Censorship")],

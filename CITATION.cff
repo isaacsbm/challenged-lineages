@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below. See LICENSE.md for the terms of use."
+title: "Challenged Lineages"
+type: dataset
+abstract: >-
+  An interactive map of banned and challenged books and the links between them, described in
+  Dublin Core with the Challenged Collections Vocabulary (ccv:).
+authors:
+  - family-names: Isaacson
+    given-names: Brittany
+date-released: 2026-10-28
+url: "https://isaacsbm.github.io/challenged-lineages/"
+repository-code: "https://github.com/isaacsbm/challenged-lineages"
+license: CC-BY-NC-ND-4.0
+keywords:
+  - banned books
+  - censorship
+  - Dublin Core
+  - linked data
+  - controlled vocabulary

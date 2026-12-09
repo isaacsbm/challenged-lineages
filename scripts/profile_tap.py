@@ -282,6 +282,7 @@ pyshacl -s profile/shapes.ttl -e terms/ccv.ttl data/collection.ttl</code></pre>
       {''.join(sections)}
     </section>
   </main>
+  {rdf.LICENCE_FOOTER_HTML}
 </div>
 </body>
 </html>

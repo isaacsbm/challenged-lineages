@@ -142,6 +142,18 @@ dl.meta dd { margin: 0; overflow-wrap: anywhere; }
 .profile-table tr.ccv th code { font-weight: 700; }
 .profile-table.pairing { max-width: 32rem; }
 
+/* Licence and citation line at the foot of each page. */
+.licence {
+  margin-top: 3rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--rule);
+  color: var(--grey);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+.licence p { margin: 0; max-width: 46rem; }
+.licence a { color: inherit; }
+
 @media (max-width: 700px) {
   body { padding: 6px; font-size: 17px; }
   .page { padding: 1rem 1rem 2rem; }

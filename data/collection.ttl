@@ -18,6 +18,9 @@
     dcterms:description "Metadata analysis of banned classics and the challenged works they inspired." ;
     dcterms:creator "Brittany Isaacson" ;
     dcterms:date "2026-10-28" ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    dcterms:rightsHolder "Brittany Isaacson" ;
+    dcterms:rights "© 2026 Brittany Isaacson. Licensed under CC BY-NC-ND 4.0: share unchanged, non-commercially, with credit. Code is all rights reserved. See LICENSE.md." ;
     dcterms:subject <http://id.loc.gov/authorities/subjects/sh85107326>, <http://id.loc.gov/authorities/subjects/sh85021828> .
 
 <http://id.loc.gov/authorities/subjects/sh85107326>

@@ -103,6 +103,9 @@ class Vocabulary:
             "dcterms:description": en(ABOUT["scope"]),
             "dcterms:creator": ABOUT["creator"],
             "dcterms:created": {"@value": ABOUT["created"], "@type": "xsd:date"},
+            "dcterms:license": {"@id": rdf.CONTENT_LICENSE},
+            "dcterms:rightsHolder": ABOUT["creator"],
+            "dcterms:rights": en(rdf.RIGHTS_STATEMENT),
             "rdfs:comment": en(ABOUT["status"]),
             "vann:preferredNamespacePrefix": ABOUT["prefix"],
             "vann:preferredNamespaceUri": rdf.CCV,
@@ -307,6 +310,7 @@ class Vocabulary:
       {''.join(schemes)}
     </section>
   </main>
+  {rdf.LICENCE_FOOTER_HTML}
 </div>
 </body>
 </html>

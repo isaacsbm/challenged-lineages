@@ -1,0 +1,28 @@
+{
+  "title": "Challenged Lineages",
+  "upload_type": "dataset",
+  "description": "<p>An interactive map of banned and challenged books and the links between them: later works that reference, retell, adapt, or answer classic works. Every record is a Dublin Core description first; the Challenged Collections Vocabulary (ccv:) adds only what Dublin Core cannot say, such as the evidence for each link and the venue, reason, initiator, and outcome of each challenge.</p><p>This archive contains the collection data (CSV, JSON-LD, Turtle), the ccv vocabulary, its DC-TAP application profile and SHACL shapes, competency questions in SPARQL, and the site that presents them. Live site: https://isaacsbm.github.io/challenged-lineages/</p><p>Data, vocabulary, and site text are licensed CC BY-NC-ND 4.0; the code is all rights reserved. See LICENSE.md.</p>",
+  "creators": [
+    {
+      "name": "Isaacson, Brittany"
+    }
+  ],
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "keywords": [
+    "banned books",
+    "censorship",
+    "book challenges",
+    "Dublin Core",
+    "linked data",
+    "controlled vocabulary",
+    "SKOS"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://isaacsbm.github.io/challenged-lineages/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
