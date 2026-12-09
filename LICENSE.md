@@ -22,7 +22,7 @@ versions, and you may not use it commercially, without written permission.
 To credit the work, cite it as:
 
 > Isaacson, B. (2026). *Challenged Lineages* [Dataset and website].
-> https://isaacsbm.github.io/challenged-lineages/
+> https://doi.org/10.5281/zenodo.24989788
 
 ## Code: all rights reserved
 

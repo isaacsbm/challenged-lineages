@@ -1,5 +1,7 @@
 # Challenged Lineages
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24989788.svg)](https://doi.org/10.5281/zenodo.24989788)
+
 An interactive map of banned and challenged books and the links between them: later works that reference, retell, adapt, or answer classic works. Every record is a Dublin Core description first. The Challenged Collections Vocabulary (`ccv:`) adds only what Dublin Core cannot say. The design follows Jamie Hazlitt's *Alice Meets FRBR* (2005).
 
 ```
@@ -162,6 +164,6 @@ Always commit the generated files (`data/`, `terms/`, `profile/`) together with 
 
 © 2026 Brittany Isaacson. The data, vocabulary, profile, questions, and site text are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): share them unchanged, non-commercially, with credit. The code is all rights reserved. See [LICENSE.md](LICENSE.md) for the details and exceptions, and [CONTRIBUTING.md](CONTRIBUTING.md) to suggest a challenge record.
 
-Cite as: Isaacson, B. (2026). *Challenged Lineages* [Dataset and website]. https://isaacsbm.github.io/challenged-lineages/
+Cite as: Isaacson, B. (2026). *Challenged Lineages* [Dataset and website]. https://doi.org/10.5281/zenodo.24989788
 
-GitHub's "Cite this repository" button reads [CITATION.cff](CITATION.cff). The licence is also stated in the data itself, as `dcterms:license` and `dcterms:rightsHolder` on the dataset and on the ccv vocabulary, from `CONTENT_LICENSE` in `scripts/rdf.py`. To relicense the vocabulary later (for example to CC BY 4.0), change it there for the vocabulary and update LICENSE.md.
+The DOI is Zenodo's concept DOI, which always resolves to the latest archived release; each release on GitHub is archived there automatically. GitHub's "Cite this repository" button reads [CITATION.cff](CITATION.cff). The licence is also stated in the data itself, as `dcterms:license` and `dcterms:rightsHolder` on the dataset and on the ccv vocabulary, from `CONTENT_LICENSE` in `scripts/rdf.py`. To relicense the vocabulary later (for example to CC BY 4.0), change it there for the vocabulary and update LICENSE.md.

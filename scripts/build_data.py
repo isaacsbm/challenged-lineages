@@ -455,7 +455,7 @@ def build_graph(records, clusters):
     dataset = {
         "@id": "",
         "@type": "dcmitype:Dataset",
-        "dcterms:identifier": "challenged-lineages",
+        "dcterms:identifier": ["challenged-lineages", rdf.DOI],
         "dcterms:title": "Challenged Lineages",
         "dcterms:description": "Metadata analysis of banned classics and the challenged works they inspired.",
         "dcterms:creator": "Brittany Isaacson",

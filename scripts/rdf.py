@@ -26,6 +26,8 @@ PROFILE = SITE + "profile#"
 # Terms of use for the data, vocabulary, and site text (see LICENSE.md). Stated once here so
 # the dataset, the vocabulary, and every generated page say the same thing.
 CONTENT_LICENSE = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+# Zenodo concept DOI: always resolves to the latest archived version (v1.0.0 is 10.5281/zenodo.24989789).
+DOI = "https://doi.org/10.5281/zenodo.24989788"
 RIGHTS_STATEMENT = ("© 2026 Brittany Isaacson. Licensed under CC BY-NC-ND 4.0: share unchanged, "
                     "non-commercially, with credit. Code is all rights reserved. See LICENSE.md.")
 # The footer each documentation page ends with. Relative links: pages sit one level below the site root.
@@ -33,7 +35,7 @@ LICENCE_FOOTER_HTML = (
     '<footer class="licence"><p>© 2026 Brittany Isaacson. Content licensed under '
     f'<a href="{CONTENT_LICENSE}">CC BY-NC-ND 4.0</a>; code all rights reserved. '
     'Cite as: Isaacson, B. (2026). <cite>Challenged Lineages</cite> [Dataset and website]. '
-    f'<a href="{SITE}">{SITE}</a>. '
+    f'<a href="{DOI}">{DOI}</a>. '
     '<a href="https://github.com/isaacsbm/challenged-lineages/blob/main/LICENSE.md">Terms of use</a> · '
     '<a href="https://github.com/isaacsbm/challenged-lineages/blob/main/CONTRIBUTING.md">Suggest a challenge record</a></p></footer>'
 )

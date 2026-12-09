@@ -16,7 +16,10 @@
     {
       "@id": "",
       "@type": "dcmitype:Dataset",
-      "dcterms:identifier": "challenged-lineages",
+      "dcterms:identifier": [
+        "challenged-lineages",
+        "https://doi.org/10.5281/zenodo.24989788"
+      ],
       "dcterms:title": "Challenged Lineages",
       "dcterms:description": "Metadata analysis of banned classics and the challenged works they inspired.",
       "dcterms:creator": "Brittany Isaacson",

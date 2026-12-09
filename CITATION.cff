@@ -9,6 +9,14 @@ authors:
   - family-names: Isaacson
     given-names: Brittany
 date-released: 2026-10-28
+doi: 10.5281/zenodo.24989788
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24989788
+    description: "Concept DOI: resolves to the latest archived version"
+  - type: doi
+    value: 10.5281/zenodo.24989789
+    description: "Version 1.0.0"
 url: "https://isaacsbm.github.io/challenged-lineages/"
 repository-code: "https://github.com/isaacsbm/challenged-lineages"
 license: CC-BY-NC-ND-4.0
